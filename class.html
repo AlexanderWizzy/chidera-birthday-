@@ -1,0 +1,190 @@
+    <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Chidera Chuma — Birthday Flyer</title>
+<style>
+  /* Reset */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html,body { height:100%; }
+  body {
+    font-family: "Trebuchet MS", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: #0b0b0b;
+    color: #EBD9B8;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding: 24px;
+  }
+
+  .flyer {
+    width: 900px;              /* change to 600/1200 if you want different sizes */
+    max-width: 100%;
+    background: linear-gradient(180deg,#080808 0%, #0f0f0f 100%);
+    border-radius: 12px;
+    padding: 34px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.02);
+    border: 1px solid rgba(235,217,184,0.06);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* thin gold frame */
+  .flyer:before {
+    content:"";
+    position:absolute;
+    inset: 16px;
+    border-radius: 10px;
+    pointer-events:none;
+    box-shadow: 0 0 0 2px rgba(235,186,95,0.06) inset, 0 0 40px rgba(235,186,95,0.03);
+    mix-blend-mode: overlay;
+  }
+
+  .photo-wrap {
+    width: 360px;
+    height: 360px;
+    margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 6px solid rgba(235,186,95,0.14);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    background: radial-gradient(ellipse at center, rgba(255,255,255,0.02), transparent 40%);
+  }
+
+  .photo-wrap img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transform: translateY(-4px);
+  }
+
+  .content {
+    text-align: center;
+    margin-top: 26px;
+    padding: 0 12px;
+  }
+
+  .headline {
+    font-size: 46px;
+    letter-spacing: 1px;
+    color: #f5e4c5;
+    font-weight: 700;
+    text-shadow: 0 6px 18px rgba(0,0,0,0.6);
+  }
+
+  .nickname {
+    margin-top:6px;
+    font-size:20px;
+    font-style: italic;
+    color: #d6b77a;
+  }
+
+  .divider {
+    width: 56%;
+    height: 1px;
+    margin: 18px auto;
+    background: linear-gradient(90deg, rgba(235,186,95,0), rgba(235,186,95,0.55), rgba(235,186,95,0));
+  }
+
+  .details {
+    margin-top: 8px;
+    color: #e9d8b6;
+    font-weight:600;
+    font-size:18px;
+    line-height:1.6;
+  }
+
+  .details .venue {
+    font-size:20px;
+    font-weight:700;
+    color: #fff0e0;
+    margin-top:6px;
+    letter-spacing:0.6px;
+  }
+
+  .host {
+    margin-top:6px;
+    color:#d6b77a;
+    font-weight:700;
+  }
+
+  .date {
+    margin-top:12px;
+    font-size:24px;
+    color:#f3d9b3;
+    font-weight:800;
+  }
+
+  .cta {
+    margin-top:20px;
+    font-size:18px;
+    font-weight:700;
+    color:#ffd68a;
+    letter-spacing:0.5px;
+  }
+
+  .make-proud {
+    margin-top:18px;
+    font-size:16px;
+    font-weight:700;
+    color:#ffdca0;
+    background: rgba(255, 214, 120, 0.06);
+    display:inline-block;
+    padding:8px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,214,120,0.08);
+  }
+
+  /* small sparkle at corners */
+  .gold-sparkle {
+    position:absolute;
+    width: 18%;
+    height: 18%;
+    right:-2%;
+    top:-1%;
+    background: radial-gradient(circle at 10% 20%, rgba(235,186,95,0.12), rgba(0,0,0,0) 40%);
+    transform: rotate(12deg);
+    pointer-events:none;
+  }
+
+  @media (max-width:520px){
+    .photo-wrap { width:260px; height:260px; }
+    .headline { font-size: 32px; }
+    .date { font-size: 18px; }
+    .flyer { padding: 20px; }
+  }
+
+</style>
+</head>
+<body>
+  <div class="flyer" role="img" aria-label="Birthday flyer for Chidera Chuma">
+    <div class="gold-sparkle"></div>
+
+    <!-- Center top photo -->
+    <div class="photo-wrap" aria-hidden="false">
+      <!-- Replace the filename below if needed; must match the uploaded file name -->
+      <img src="images/1764265871779-removebg-preview.png" alt="Chidera Chuma photo">
+    </div>
+
+    <div class="content">
+      <div class="headline">Chidera Chuma</div>
+      <div class="nickname">aka <strong>"Chidoski Money"</strong></div>
+
+      <div class="divider" role="separator"></div>
+
+      <div class="details">
+        <div class="venue">Best Western Plus Enugu</div>
+        <div class="host">Hosted by <strong>Alexander Wizzy</strong></div>
+        <div class="date">10th December 2025</div>
+      </div>
+
+      <div class="cta">You're invited — come celebrate in style</div>
+      <div class="make-proud">Make me proud always</div>
+    </div>
+  </div>
+</body>
+</html>
