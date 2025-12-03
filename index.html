@@ -1,144 +1,37 @@
-    <!DOCTYPE html>
+    <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EcoDev Solutions | Economic Growth & Impact</title>
-  <meta name="description" content="EcoDev Solutions empowers communities and businesses through sustainable economic development projects. Join us in driving growth.">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family: 'Roboto', sans-serif; color:#333; line-height:1.6; scroll-behavior:smooth; background:#f9f9f9; }
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Chidera Chuma — Birthday Flyer</title>
 
-    /* Header */
-    header { background:#0d6efd; color:white; padding:20px 0; position:sticky; top:0; z-index:1000; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
-    nav { display:flex; justify-content: space-between; align-items:center; max-width:1200px; margin:auto; padding:0 20px; }
-    nav a { color:white; text-decoration:none; margin-left:20px; font-weight:500; transition:0.3s; }
-    nav a:hover { color:#ffc107; text-decoration:underline; }
-
-    /* Hero Section */
-    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; height:90vh; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1581091215363-2c5a1bbbc2f3?auto=format&fit=crop&w=1470&q=80') no-repeat center/cover; color:white; }
-    .hero h1 { font-size:3rem; margin-bottom:20px; opacity:0; animation: slideDown 1s ease-out forwards; }
-    .hero p { font-size:1.3rem; margin-bottom:30px; opacity:0; animation: slideUp 1.2s ease-out forwards; animation-delay:0.5s; }
-    .hero button { background: linear-gradient(45deg,#ffc107,#ffdd57); border:none; padding:15px 30px; font-size:1rem; font-weight:bold; cursor:pointer; border-radius:5px; animation: bounceIn 1.5s ease-out forwards infinite; }
-
-    /* Sections */
-    section { padding:80px 20px; max-width:1200px; margin:auto; opacity:0; transform:translateY(50px); transition: all 1s ease-in-out; }
-    section.visible { opacity:1; transform:translateY(0); }
-    h2 { text-align:center; margin-bottom:40px; font-size:2.2rem; color:#0d6efd; }
-
-    .about, .services, .projects { display:grid; gap:30px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
-    .card { background:white; padding:20px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s; }
-    .card:hover { transform:translateY(-15px); box-shadow:0 15px 25px rgba(0,0,0,0.2); }
-
-    /* Call to Action */
-    .cta { text-align:center; background:#0d6efd; color:white; padding:60px 20px; border-radius:10px; }
-    .cta button { background: linear-gradient(45deg,#ffc107,#ffdd57); border:none; padding:15px 30px; font-size:1.2rem; font-weight:bold; cursor:pointer; border-radius:5px; transition:0.3s; }
-    .cta button:hover { background: linear-gradient(45deg,#e0a800,#ffcc00); }
-
-    /* Footer */
-    footer { text-align:center; padding:30px 20px; background:#f1f1f1; margin-top:40px; }
-
-    /* Floating Button */
-    .float-btn { position:fixed; bottom:30px; right:30px; background:#0d6efd; color:white; padding:15px 25px; border-radius:50px; font-weight:bold; cursor:pointer; box-shadow:0 5px 15px rgba(0,0,0,0.2); transition:0.3s, box-shadow 0.4s ease-in-out; z-index:1000; }
-    .float-btn:hover { background:#ffc107; color:#333; box-shadow:0 0 20px rgba(255,193,7,0.7), 0 0 40px rgba(255,193,7,0.5); transform:scale(1.05); }
-
-    /* Animations */
-    @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
-    @keyframes slideDown {0%{transform:translateY(-50px); opacity:0;} 100%{transform:translateY(0); opacity:1;} }
-    @keyframes slideUp {0%{transform:translateY(50px); opacity:0;} 100%{transform:translateY(0); opacity:1;} }
-    @keyframes bounceIn {0%,100%{transform:scale(1);} 50%{transform:scale(1.08);} }
-
-    @media(max-width:768px){ .hero h1{font-size:2.2rem;} .hero p{font-size:1rem;} }
-  </style>
 </head>
 <body>
+  <div class="flyer" role="img" aria-label="Birthday flyer for Chidera Chuma">
+    <div class="gold-sparkle"></div>
 
-  <!-- Header -->
-  <header>
-    <nav>
-      <div class="logo"><h2>EcoDev Solutions</h2></div>
-      <div class="menu">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+    <!-- Center top photo -->
+    <div class="photo-wrap" aria-hidden="false">
+      <!-- Replace the filename below if needed; must match the uploaded file name -->
+      <img src="images/1764265871779-removebg-preview.png" alt="Chidera Chuma photo">
+    </div>
+
+    <div class="content">
+      <div class="headline">Chidera Chuma</div>
+      <div class="nickname">aka <strong>"Chidoski Money"</strong></div>
+
+      <div class="divider" role="separator"></div>
+
+      <div class="details">
+        <div class="venue">Best Western Plus Enugu</div>
+        <div class="host">Hosted by <strong>Alexander Wizzy</strong></div>
+        <div class="date">10th December 2025</div>
       </div>
-    </nav>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <h1>Driving Economic Growth, Together</h1>
-    <p>Empowering communities and businesses through sustainable development solutions.</p>
-    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
-  </section>
-
-  <!-- About Section -->
-  <section id="about">
-    <h2>About Us</h2>
-    <div class="about">
-      <div class="card"><h3>Our Mission</h3><p>Foster economic development with impactful solutions that empower communities and drive growth.</p></div>
-      <div class="card"><h3>Our Vision</h3><p>Be the leading catalyst for sustainable economic advancement in every region we serve.</p></div>
-      <div class="card"><h3>Our Values</h3><p>Integrity, Innovation, Collaboration, and Impact guide every project we undertake.</p></div>
+      <div class="cta">You're invited — come celebrate in style</div>
+      <div class="make-proud">Make me proud always</div>
     </div>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services">
-    <h2>What We Do</h2>
-    <div class="services">
-      <div class="card"><h3>Business Development</h3><p>Strategic guidance, resources, and support to help businesses grow.</p></div>
-      <div class="card"><h3>Community Projects</h3><p>Initiatives that improve livelihoods and stimulate local economies.</p></div>
-      <div class="card"><h3>Consulting Services</h3><p>Expert advice to organizations seeking to maximize impact and efficiency.</p></div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <h2>Our Impact</h2>
-    <div class="projects">
-      <div class="card"><h3>Project Alpha</h3><p>Empowered 500 local entrepreneurs through training and funding support.</p></div>
-      <div class="card"><h3>Green Growth Initiative</h3><p>Implemented sustainable practices in agriculture that increased yields by 40%.</p></div>
-      <div class="card"><h3>Tech Boost</h3><p>Connected startups with investors, resulting in over $2M in new funding.</p></div>
-    </div>
-  </section>
-
-  <!-- Call to Action -->
-  <section class="cta">
-    <h2>Join Us in Driving Change</h2>
-    <p>Whether you’re a partner, investor, or talented professional, your contribution matters.</p>
-    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Us</button>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <h2>Contact Us</h2>
-    <div class="about">
-      <div class="card"><h3>Email</h3><p>info@ecodevsolutions.com</p></div>
-      <div class="card"><h3>Phone</h3><p>+234 706 466 9844</p></div>
-      <div class="card"><h3>Address</h3><p>Lagos, Nigeria</p></div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 EcoDev Solutions. All rights reserved.</p>
-  </footer>
-
-  <!-- Floating Connect Button -->
-  <div class="float-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Connect With Me</div>
-
-  <script>
-    // Scroll animation for sections
-    const sections = document.querySelectorAll('section');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if(entry.isIntersecting){ entry.target.classList.add('visible'); }
-      });
-    }, { threshold: 0.2 });
-    sections.forEach(section => observer.observe(section));
-  </script>
-
+  </div>
+  <link rel="stylesheet" href="style.css"/>
 </body>
 </html>
